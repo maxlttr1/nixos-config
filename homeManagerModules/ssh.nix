@@ -27,6 +27,11 @@
         User git
         IdentityFile ${config.sops.secrets."ssh/github/private".path}
         IdentitiesOnly yes
+      Host gitlab.univ-nantes.fr
+        HostName gitlab.univ-nantes.fr
+        User git
+        IdentityFile ${config.sops.secrets."ssh/gitlab-univ-nantes/private".path}
+        IdentitiesOnly yes
     '';
   };
 }
