@@ -1,4 +1,5 @@
 {
+  custom.devenv.enable = true;
   custom.firefox.enable = true;
   custom.git.enable = true;
   custom.i2p-browser.enable = true;

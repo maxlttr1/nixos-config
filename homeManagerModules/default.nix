@@ -1,6 +1,7 @@
 {
   imports = [
     ./common
+    ./devenv
 
     ./firefox.nix
     ./fonts.nix
