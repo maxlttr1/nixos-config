@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ lib, pkgs, ... }:
 
 {
   custom.boot.enable = lib.mkForce false;
@@ -7,4 +7,7 @@
   custom.networkManager.enable = lib.mkForce true;
   custom.ssh.enable = true;
   custom.syncthing.enable = true;
+
+  boot.kernelPackages = lib.mkForce pkgs.linuxPackages;
+  boot.kernelParams = lib.mkForce [ ];
 }
