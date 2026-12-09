@@ -3,7 +3,7 @@ services:
     image: codercom/code-server:latest
     ports:
       - "${TAILSCALE_IP}:8088:8080"
-    user: "${PUID}:${PGID}"
+    # user: "${PUID}:${PGID}"
     volumes:
       - code-server-local:/home/coder/.local
       - code-server-config:/home/coder/.config
