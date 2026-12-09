@@ -19,6 +19,7 @@
           pandas
           pyserial
           requests
+          uv
         ]
       ))
     ];
