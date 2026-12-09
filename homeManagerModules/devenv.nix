@@ -14,7 +14,8 @@
     ];
 
     home.shellAliases = {
-      dv = "devenv --from github:maxlttr1/nixos-config?dir=homeManagerModules/devenv";
+      "dv" = "devenv --from github:maxlttr1/nixos-config";
+      "dv python" = "devenv --from github:maxlttr1/nixos-config -P python shell";
     };
   };
 }
