@@ -16,3 +16,4 @@ compose_files:
 
 prune_images: true
 force_image_pull: true
+force_recreate: true
