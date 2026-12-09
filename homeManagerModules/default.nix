@@ -1,8 +1,8 @@
 {
   imports = [
     ./common
-    ./devenv
 
+    ./devenv.nix
     ./firefox.nix
     ./fonts.nix
     ./git.nix

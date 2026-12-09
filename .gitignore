@@ -1,4 +1,9 @@
-.direnv
 *.kde*
 nixosModules/common/docker/inactive/homeAssistant/*
 nixosModules/common/docker/inactive/mosquitto/*
+
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+.direnv
+.pre-commit-config.yaml
