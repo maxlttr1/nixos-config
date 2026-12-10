@@ -134,21 +134,23 @@
     };
 
     # Kernel boot parameters (passed at boot time, cannot be changed without reboot)
-    boot.kernelParams = [
-      # Enable kernel lockdown in integrity mode - prevents unauthorized kernel modifications
-      "lockdown=integrity"
-      # Enforce signed kernel modules only - blocks loading of unsigned/malicious modules
-      "module.sig_enforce=1"
-      # Disables vsyscalls, they've been replaced with vDSO
-      "vsyscall=none"
-      # Enables randomization in the kernel’s page allocator
-      "page_alloc.shuffle=1"
-      # Enables zeroing of memory during allocation and free time (helps mitigate use-after-free vulnerabilaties)
-      # "init_on_alloc=1"
-      # "init_on_free=1"
-      # Makes it harder to influence slab cache layout
-      "slab_nomerge"
-    ];
+    /*
+      boot.kernelParams = [
+        # Enable kernel lockdown in integrity mode - prevents unauthorized kernel modifications
+        "lockdown=integrity"
+        # Enforce signed kernel modules only - blocks loading of unsigned/malicious modules
+        "module.sig_enforce=1"
+        # Disables vsyscalls, they've been replaced with vDSO
+        "vsyscall=none"
+        # Enables randomization in the kernel’s page allocator
+        "page_alloc.shuffle=1"
+        # Enables zeroing of memory during allocation and free time (helps mitigate use-after-free vulnerabilaties)
+        # "init_on_alloc=1"
+        # "init_on_free=1"
+        # Makes it harder to influence slab cache layout
+        "slab_nomerge"
+      ];
+    */
 
     security = {
       # Forbids setting "user.max_user_namespaces" = 0 in sysctl
