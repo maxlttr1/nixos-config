@@ -40,7 +40,7 @@
   };
 
   environment.etc.crypttab.text = ''
-    crypted UUID=bdd53395-58e0-48cd-9077-0509588b7b78 /root/luks-keyfile-sdb
-    crypted UUID=d0adb292-85fe-4b2e-8930-28b9c3d349c9 /root/luks-keyfile-sdc
+    sdb-crypted UUID=bdd53395-58e0-48cd-9077-0509588b7b78 /root/luks-keyfile-sdb
+    sdc-crypted UUID=d0adb292-85fe-4b2e-8930-28b9c3d349c9 /root/luks-keyfile-sdc
   '';
 }
