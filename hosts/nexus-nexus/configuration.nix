@@ -15,8 +15,20 @@
   };
   custom.syncthing.enable = true;
 
-  fileSystems."/home/${settings.username}/mountedDisk" = {
-    device = "/dev/mapper/crypted";
+  fileSystems."/mnt/sdb" = {
+    device = "/dev/mapper/sdb-crypted";
+    fsType = "ext4";
+    options = [
+      "nofail"
+      "nosuid"
+      "nodev"
+      "noatime"
+      "noexec"
+    ];
+  };
+
+  fileSystems."/mnt/sdc" = {
+    device = "/dev/mapper/sdc-crypted";
     fsType = "ext4";
     options = [
       "nofail"
@@ -28,6 +40,7 @@
   };
 
   environment.etc.crypttab.text = ''
-    crypted UUID=a3aaa894-4616-403d-af66-dc3cd67fcce7 /root/luks-keyfile
+    crypted UUID=bdd53395-58e0-48cd-9077-0509588b7b78 /root/luks-keyfile-sdb
+    crypted UUID=d0adb292-85fe-4b2e-8930-28b9c3d349c9 /root/luks-keyfile-sdc
   '';
 }
