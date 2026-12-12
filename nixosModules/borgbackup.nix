@@ -78,5 +78,26 @@
         '';
       };
     };
+
+    services.rsync = {
+      enable = true;
+      jobs."Nextcloud-backup" = {
+        sources = [ "/mnt/sdb/Nextcloud-backup" ];
+        destination = "/mnt/sdc/Nextcloud-backup";
+        timerConfig = {
+          OnCalendar = "daily";
+          Persistent = true;
+        };
+        settings = {
+          archive = true;
+          hard-links = true;
+          acls = true;
+          xattrs = true;
+          numeric-ids = true;
+          info = "progress2";
+          delete = false;
+        };
+      };
+    };
   };
 }
