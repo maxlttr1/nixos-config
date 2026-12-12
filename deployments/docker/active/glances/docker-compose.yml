@@ -16,7 +16,9 @@ services:
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - /etc/os-release:/etc/os-release:ro
-      - ${HOME}/mountedDisk/info.glances:/mnt/info.glances:ro
+      # - ${HOME}/mountedDisk/info.glances:/mnt/info.glances:ro
+      - /mnt/sdb:/mnt/sdb:ro
+      - /mnt/sdc:/mnt/sdc:ro
     environment:
       - "GLANCES_OPT=-w --enable-plugin smart"
     cap_add:

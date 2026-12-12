@@ -40,7 +40,8 @@
             "doco-cd:/data"
             "/run/secrets:/run/secrets:ro"
             "/etc/os-release:/etc/os-release:ro"
-            "/home/${settings.username}/mountedDisk/info.glances:/home/${settings.username}/mountedDisk/info.glances:ro"
+            "/mnt/sdb:/mnt/sdb:ro"
+            "/mnt/sdc:/mnt/sdc:ro"
           ];
           extraOptions = [
             # "--cap-drop=ALL"
