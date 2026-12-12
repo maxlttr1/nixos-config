@@ -46,7 +46,7 @@
         persistentTimer = true;
         postHook = ''
           ${pkgs.borgbackup}/bin/borg compact ${
-            config.services.borgbackup.jobs."borgbackup-job-home-stack".repo
+            config.services.borgbackup.jobs."borgbackup-job-home-stack-sdb".repo
           }
         '';
       };
@@ -73,7 +73,7 @@
         persistentTimer = true;
         postHook = ''
           ${pkgs.borgbackup}/bin/borg compact ${
-            config.services.borgbackup.jobs."borgbackup-job-home-stack".repo
+            config.services.borgbackup.jobs."borgbackup-job-home-stack-sdc".repo
           }
         '';
       };
