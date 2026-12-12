@@ -83,7 +83,7 @@
       enable = true;
       jobs."Nextcloud-backup" = {
         sources = [ "/mnt/sdb/Nextcloud-backup" ];
-        destination = "/mnt/sdc/Nextcloud-backup";
+        destination = "/mnt/sdc";
         timerConfig = {
           OnCalendar = "daily";
           Persistent = true;
