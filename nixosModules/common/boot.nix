@@ -41,6 +41,10 @@
       consoleMode = "max";
       configurationLimit = 10;
       editor = false;
+      bootCounting = {
+        enable = true;
+        tries = 2;
+      };
     };
 
     boot.lanzaboote = {
