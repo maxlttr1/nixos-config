@@ -15,7 +15,7 @@ services:
     command:
       - "--global.sendAnonymousUsage=false"
       # - "--log.level=DEBUG"
-      - "--api.dashboard=true"
+      # - "--api.dashboard=true"
       # - "--api.insecure=true"
       # - "--api.debug=true"
       - "--entrypoints.local_websecure.address=:444"
@@ -28,7 +28,7 @@ services:
       - "--certificatesresolvers.myresolver.acme.dnschallenge=true"
       - "--certificatesresolvers.myresolver.acme.dnschallenge.provider=ovh"
       - "--experimental.plugins.sablier.moduleName=github.com/sablierapp/sablier-traefik-plugin"
-      - "--experimental.plugins.sablier.version=v1.4.0"
+      - "--experimental.plugins.sablier.version=v1.6.0"
     env_file:
       - /run/secrets/env/ovh-perm.env
     restart: unless-stopped
